@@ -15,6 +15,7 @@
     リモートリポジトリから最新を取ってくる。  
     但し、ローカルリポジトリには反映しない。
 
+[GitHubに100MB超のファイルを置く -- git push に失敗してからの対処方法](https://qiita.com/kanaya/items/ad52f25da32cb5aa19e6)
 * merege
 
 
